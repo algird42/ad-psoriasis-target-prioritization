@@ -211,7 +211,9 @@ def main():
                         ("priority_PSO", "priority_PSO.tsv"), ("shared_targets", "shared_targets.tsv"),
                         ("priority_sensitivity", "priority_sensitivity.tsv"),
                         ("deconv_gene_celltype", "deconv_gene_celltype.tsv"), ("deconv_L_vs_NL", "deconv_celltype_L_vs_NL.tsv"),
-                        ("druggability_drugs", "druggability_drugs.tsv")]:
+                        ("druggability_drugs", "druggability_drugs.tsv"),
+                        ("deconv_rctd", "deconv_rctd_gene_celltype.tsv"), ("deconv_rctd_L_vs_NL", "deconv_rctd_celltype_L_vs_NL.tsv"),
+                        ("deconv_rctd_vs_nnls", "deconv_rctd_vs_nnls.tsv")]:
             if (RES / f).exists():
                 sheets.append((name, pl.read_csv(RES / f, separator="\t", infer_schema_length=10000)))
         for name, df in sheets:

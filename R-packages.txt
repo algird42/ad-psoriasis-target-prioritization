@@ -1,3 +1,6 @@
-# R 4.6.2. Install: install.packages(c("coloc", "data.table"))
-coloc       5.2.3   # coloc.bf_bf, coloc.abf
+# R 4.6.2
+# install.packages(c("coloc", "data.table", "remotes", "pals", "fields"))
+# remotes::install_github("dmcable/spacexr", auth_token = NULL, build_vignettes = FALSE, upgrade = "never")
+coloc       5.2.3    # coloc.bf_bf, coloc.abf
 data.table  1.18.6
+spacexr     2.2.1    # RCTD (GitHub dmcable/spacexr); needs pals, fields, quadprog, doParallel, foreach, Matrix

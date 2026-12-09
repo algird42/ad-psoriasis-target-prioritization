@@ -35,13 +35,16 @@ druggability:               ## 07: Open Targets + gnomAD (network; responses cac
 pqtl:                       ## 08: pQTL x GWAS colocalisation (FinnGen Olink / SomaScan)
 	$(RUN) Rscript scripts/08_coloc_pqtl.R
 
-spatial:                    ## 09: Visium, replication, CosMx, Xenium, merge + maps, deconvolution
+spatial:                    ## 09: Visium, replication, CosMx, Xenium, merge + maps, deconvolution (NNLS, RCTD)
 	$(RUN) $(PY) scripts/09_spatial_visium.py
 	$(RUN) $(PY) scripts/09_spatial_visium_repl.py
 	$(RUN) $(PY) scripts/09_spatial_cosmx.py
 	$(RUN) $(PY) scripts/09_spatial_xenium.py
 	$(RUN) $(PY) scripts/09_spatial_summary.py
 	$(RUN) $(PY) scripts/09_spatial_deconv.py
+	$(RUN) $(PY) scripts/09_spatial_rctd_prep.py
+	$(RUN) Rscript scripts/09d_deconv_rctd.R 1
+	$(RUN) $(PY) scripts/09_spatial_rctd_compare.py
 
 score:                      ## 10: integrated priority score + sensitivity analysis
 	$(RUN) $(PY) scripts/10_scoring.py

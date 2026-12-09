@@ -1,13 +1,13 @@
 disease	gene	gene_id	max_PPH4	best_context	n_tier1	n_tier2	n_tier3	tier1_specificity	ubiquitous_eqtl	n_gtex_coloc_clpp	n_gtex_with_eqtl	n_loci	gwas_leads	in_other_disease	n_coloc_PPH4_0.5	max_PPH4_p12_1e5	contexts_PPH4_0.8	tier3_contexts_clpp	tier3_contexts_lbf	max_PPH4_tier3
 AD	FLG	ENSG00000143631	1.0	GTEx_v10|skin (suprapubic)	2	0	0	1.0	false	2	38	1	chr1_152312600_CACTG_C	false	2	1.0	GTEx_v10|skin; GTEx_v10|skin (suprapubic)			
-AD	OVOL1	ENSG00000172818	1.0	MAGE|LCL	0	2	0	0.0	false	1	7	1	chr11_65791795_A_G	false	2	1.0	GTEx_v10|LCL; MAGE|LCL			
 AD	ARRDC1	ENSG00000197070	1.0	MAGE|LCL	0	3	11	0.0	false	14	29	1	chr9_137605991_G_A	false	3	1.0	GTEx_v10|LCL; GTEx_v10|blood; MAGE|LCL	adipose; adipose (visceral); breast; esophagus (gej); esophagus (muscularis); heart (atrial appendage); heart (left ventricle); lung; muscle; thyroid; tibial nerve		
-AD	AP5B1	ENSG00000254470	1.0	MAGE|LCL	0	2	0	0.0	false	1	16	1	chr11_65791795_A_G	false	2	1.0	GTEx_v10|LCL; MAGE|LCL			
+AD	OVOL1	ENSG00000172818	1.0	MAGE|LCL	0	2	0	0.0	false	1	7	1	chr11_65791795_A_G	false	2	1.0	GTEx_v10|LCL; MAGE|LCL			
 AD	ENSG00000255404	ENSG00000255404	1.0	MAGE|LCL	0	1	0	0.0	false	0	0	1	chr11_65791795_A_G	false	1	1.0	MAGE|LCL			
+AD	AP5B1	ENSG00000254470	1.0	MAGE|LCL	0	2	0	0.0	false	1	16	1	chr11_65791795_A_G	false	2	1.0	GTEx_v10|LCL; MAGE|LCL			
 AD	CCR7	ENSG00000126353	0.9999	OneK1K_reannotated|CD8+ TEM cell	2	2	0	0.5	false	0	3	2	chr17_40608272_T_A,chr17_40625921_A_ACTG	false	4	1.0	INTERVAL_RNA|blood; OneK1K_reannotated|CD4+ TCM cell; OneK1K_reannotated|CD8+ TEM cell			
 AD	MIR4435-2HG	ENSG00000172965	0.9997	GTEx_v10|LCL	2	1	2	0.4	false	3	22	1	chr2_111410354_T_C	false	3	0.9999	GTEx_v10|LCL; GTEx_v10|skin; GTEx_v10|skin (suprapubic)	muscle; transverse colon		
-AD	PPP6R1	ENSG00000105063	0.9994	INTERVAL_RNA|blood	0	1	0	0.0	false	0	7	1	chr19_55251894_G_A	false	1	0.9997	INTERVAL_RNA|blood			
 AD	BRSK1	ENSG00000160469	0.9994	INTERVAL_RNA|blood	0	1	0	0.0	false	0	2	1	chr19_55251894_G_A	false	1	0.9997	INTERVAL_RNA|blood			
+AD	PPP6R1	ENSG00000105063	0.9994	INTERVAL_RNA|blood	0	1	0	0.0	false	0	7	1	chr19_55251894_G_A	false	1	0.9997	INTERVAL_RNA|blood			
 AD	IL2RA	ENSG00000134460	0.994	OneK1K_reannotated|CD4+ TCM cell	1	1	0	0.5	false	0	10	1	chr10_6055320_T_C	false	2	0.997	INTERVAL_RNA|blood; OneK1K_reannotated|CD4+ TCM cell			
 AD	ZNF652	ENSG00000198740	0.9848	MAGE|LCL	0	1	0	0.0	false	0	10	1	chr17_49361940_G_A	false	1	0.9923	MAGE|LCL			
 AD	PRORP	ENSG00000100890	0.9767	GTEx_v10|skin	2	1	0	0.667	false	0	18	1	chr14_35150610_A_G	false	3	0.9882	GTEx_v10|LCL; GTEx_v10|skin; GTEx_v10|skin (suprapubic)			

@@ -136,7 +136,8 @@ choices that are often skipped.
 - **Spatial validation at three levels:**
   - zone localisation by marker-signature correlation;
   - lesional vs non-lesional pseudobulk with replication across four Visium datasets and CosMx 6K;
-  - reference-based deconvolution against a skin single-cell atlas.
+  - reference-based deconvolution against a skin single-cell atlas (RCTD, with an NNLS sensitivity
+    analysis).
 - **Everything under a 6 GB memory cap.** HDF5 and Parquet files of 2-12 GB are streamed in chunks, and
   every heavy step runs in a memory-limited scope.
 
@@ -297,20 +298,36 @@ Thresholds are given where they are used; the script docstrings repeat them.
     probes show an artefactual uniform L vs NL shift that tracks cell depth.
 - **Xenium.** Healthy skin, 2 sections. Graph-based clusters are labelled by marker signatures. Only 3
   candidates are in the panel (IL1RL1, IL2RA, CCR7).
-- **Deconvolution** (`09_spatial_deconv.py`). RCTD-like, implemented with NNLS. The R package spacexr
-  could not be installed on the analysis machine.
-  - Reference: Reynolds 2021 raw counts, fine labels merged into 16 types, 1,000 cells sampled per type.
-    Each type's profile is the mean per-cell count fraction.
-  - Markers: CP10k >= 0.5 and log2FC >= 1.5 vs the mean of the other types; top 60 per type; 900 genes
-    in total.
-  - Platform effect: per dataset, fit the bulk composition by NNLS, then scale each gene by
-    observed / fitted, clipped to [0.1, 10]. This is the same idea as RCTD's platform normalisation.
+- **Deconvolution, main: RCTD** (spacexr 2.2.1; `09_spatial_rctd_prep.py`, `09d_deconv_rctd.R`,
+  `09_spatial_rctd_compare.py`).
+  - Reference: Reynolds 2021 raw counts. Fine labels are merged into 16 types: basal and differentiated
+    keratinocytes, fibroblasts, vascular and lymphatic endothelium, pericytes, melanocytes, Schwann cells,
+    T helper, T cytotoxic, Treg, NK/ILC, macrophages, dendritic cells, Langerhans cells, mast cells.
+    1,000 cells are sampled per type (seed 0).
+  - Genes: the top 300 per type by log2FC (CP10k >= 0.5), plus the candidates, restricted to genes present
+    in both Visium datasets: 3,046 genes. RCTD then selects 1,534 DE genes itself.
+  - Run in `doublet_mode = "full"`, one section at a time, so the platform effect is fitted per section.
+    Spots with fewer than 100 UMI are dropped.
+  - Sections: the 40 sections from AD and psoriasis patients with both lesional and non-lesional biopsies.
+    - GSE206391: 4 AD and 3 psoriasis patients.
+    - GSE197023: 6 AD pairs.
+    - 26,731 spots in total.
+  - Resources: 1 core, 1.9 GB peak, 105 min. A 4-core run under the same cap exhausted system memory on the
+    15 GB laptop.
+- **Deconvolution, sensitivity: NNLS** (`09_spatial_deconv.py`). An independent RCTD-like implementation
+  with the same reference cells.
+  - Markers: 900 genes; per type, CP10k >= 0.5 and log2FC >= 1.5 vs the mean of the other types, top 60.
+  - Platform effect: fit the bulk composition by NNLS, then scale each gene by observed / fitted, clipped
+    to [0.1, 10].
   - Spots: NNLS on marker count fractions, rows weighted by 1/√(bulk expression).
-  - Applied to 69k spots (GSE206391 all sections, GSE197023 L/NL).
-  - Outputs:
-    - composition per section, and L vs NL paired over patients;
-    - per gene: depth-partial correlation with each type's proportion, and L vs NL inside spots where the
-      gene's top type contributes >= 30% of the RNA.
+  - Applied to all GSE206391 sections and the GSE197023 lesional / non-lesional sections. Spots need >= 50
+    marker counts.
+- **Downstream statistics** (identical for both methods):
+  - composition per section, and lesional vs non-lesional paired over patients;
+  - per gene: depth-partial Spearman correlation with each type's weight across spots, and the top type;
+  - lesional vs non-lesional of the gene inside spots where its top type has weight >= 0.3.
+
+  The two methods are compared on the 18,851 spots both retain.
 
 ### 10. Integrated score (`10_scoring.py`)
 
@@ -408,17 +425,39 @@ pure colocalisation strength favours other genes.
 
 - **Up in lesions in several datasets:** CCR7 (both diseases), PPIF, TUBG1, HSD17B1 and OVOL1 (psoriasis).
 - **Down:** GATA3, SATB1, ZNF652, STMN3, ELMO1.
-- **Deconvolution.** Lesional sections have more differentiated-keratinocyte RNA and less fibroblast RNA:
-  - AD: +0.19, p = 0.003, 10 pairs;
-  - psoriasis: +0.42, p = 0.03, 3 pairs.
+- **Deconvolution (RCTD).** Lesional sections have more differentiated-keratinocyte RNA:
+  - AD: +0.17, p = 0.002, 10 pairs;
+  - psoriasis: +0.35, p = 0.08, 3 pairs.
 
-  This is the epidermal thickening that partly drives bulk L vs NL differences.
+  AD lesions also have less basal-keratinocyte RNA (−0.06, p = 0.04) and less fibroblast RNA (−0.08,
+  p = 0.05). This is the epidermal thickening that partly drives bulk lesional vs non-lesional differences.
 - **GATA3 within differentiated keratinocytes.** GATA3 stays lower in lesions even inside spots dominated
-  by differentiated keratinocytes (AD p = 0.001; psoriasis p = 0.004), so its loss is not only a
-  composition effect.
+  by differentiated keratinocytes (RCTD: AD −0.66, p = 0.005; psoriasis −1.85, p = 0.001). Its loss is
+  therefore not only a composition effect. FLG behaves the same way in psoriasis (−2.4, p = 0.03).
+- **Gene-to-cell-type assignment** (top type by spot-level correlation):
+
+  | gene | RCTD | NNLS |
+  |---|---|---|
+  | CCR7 | dendritic cells | dendritic cells |
+  | IL2RA | dendritic cells | dendritic cells |
+  | FLG, OVOL1, PPIF, GATA3, TUBG1 | differentiated keratinocytes | differentiated keratinocytes |
+  | IL18R1 | mast cells (weak, r = 0.07) | mast cells (weak) |
+
+  IL1RL1, IL23R and IL18RAP are detected in too few spots to assign. CCR7 and IL2RA most likely mark
+  mature (migratory) dendritic cells and the T cells around them.
+- **RCTD vs NNLS.**
+  - Per-spot weights agree well for abundant types: fibroblasts r = 0.95, differentiated keratinocytes
+    0.89, pericytes 0.86, vascular endothelium 0.77, basal keratinocytes 0.74.
+  - They agree poorly for T, NK and ILC cells (r = 0.20-0.28), which NNLS assigns almost no RNA.
+  - The keratinocyte and fibroblast lesional vs non-lesional shifts and every gene-to-cell-type assignment
+    above agree between the methods.
+  - The two methods disagree for TNFAIP3 (weak correlations, 0.04-0.05) and for immune-cell shifts in
+    psoriasis. RCTD finds less T helper and T cytotoxic RNA in lesions (p = 0.03 and 0.005, 3 pairs);
+    NNLS finds no change.
 
 ![Expression maps, AD](results/figures/spatial_AD_maps.png)
-![Deconvolution, AD](results/figures/deconv_maps_AD.png)
+![RCTD, AD](results/figures/deconv_rctd_maps_AD.png)
+![RCTD vs NNLS](results/figures/deconv_rctd_vs_nnls.png)
 
 ## Limitations
 
@@ -441,8 +480,9 @@ pure colocalisation strength favours other genes.
   - Bulk L vs NL differences partly reflect tissue composition.
   - Paired n is small: 4 AD and 3 psoriasis pairs in the main dataset.
   - Many immune genes are below detection.
-  - Deconvolved immune fractions are small and depend on the gene weighting (tested: none, 1/√bulk, 1/bulk).
-    They are used to rank within a gene, not as cell counts.
+  - Deconvolved immune fractions are small (1-2% of RNA per T-cell type). They depend on the method
+    (RCTD vs NNLS, r = 0.2-0.5 for lymphocytes) and, for NNLS, on the gene weighting. They are used to rank
+    cell types within a gene, not as cell counts. Weights are fractions of RNA, not of cells.
 - **scRNA screen.** "Up in lesional" uses nominal p < 0.05 without multiple-testing correction.
 - **Druggability.**
   - Clinical outcomes that Open Targets does not encode (`clinical_note`) are entered by hand from the
@@ -459,7 +499,8 @@ pure colocalisation strength favours other genes.
 
 ```bash
 conda env create -f environment.yml && conda activate adprio
-Rscript -e 'install.packages(c("coloc", "data.table"))'
+Rscript -e 'install.packages(c("coloc", "data.table", "remotes", "pals", "fields"))'
+Rscript -e 'remotes::install_github("dmcable/spacexr", auth_token = NULL, build_vignettes = FALSE)'
 cp config.example.yaml config.yaml     # set data_dir (about 80 GB free space)
 make data                              # downloads public inputs listed in data/manifest.txt
 make all                               # steps 01-10 + Excel report
@@ -472,12 +513,14 @@ make all                               # steps 01-10 + Excel report
   - eQTL lbf preparation for the 8 GB INTERVAL parquet: 0.6 GB.
   - `coloc.bf_bf`: up to 3.6 GB.
   - CosMx: 3.5 GB.
-  - Deconvolution: 1.6 GB.
+  - NNLS deconvolution: 1.6 GB.
+  - RCTD on 1 core: 1.9 GB.
   - Everything else: under 1 GB.
 - **Runtime.**
   - Downloads take several hours.
   - The coloc step takes minutes per eQTL dataset.
   - Spatial analyses take minutes per dataset.
+  - RCTD takes about 105 min for 40 sections on one core.
   - Druggability needs network access; its responses are cached.
 - **Committed metadata.** Small sample-metadata files used by the scripts are in `work/`: GEO sample
   annotation, CosMx FOV map and pQTL probe lists. All other intermediates are rebuilt.
