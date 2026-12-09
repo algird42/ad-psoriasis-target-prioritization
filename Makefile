@@ -9,6 +9,23 @@ LBF := $(shell grep -o 'QTD[0-9]*\.lbf_variable' data/manifest.txt | sed 's/\.lb
 .PHONY: all data genetics coloc expression mr druggability pqtl spatial score report clean-results
 all: genetics coloc expression mr druggability pqtl spatial score report
 
+# Step order, so that `make -j` never reads a missing or stale intermediate:
+#   genetics -> coloc -> {expression, mr, druggability, spatial} -> score -> report   (pqtl -> score)
+# `report` reruns 04_summarize_coloc_v2.py, which rewrites candidate_genes_v2.tsv and coloc_lbf.tsv, so it
+# must also wait for every step that reads them. The order is order-only and applies only between steps
+# requested in the same run (`make all`, or e.g. `make coloc score`): `make score` alone still rescores
+# from the existing intermediates instead of rerunning the whole pipeline.
+STEPS := genetics coloc expression mr druggability pqtl spatial score report
+GOALS := $(or $(MAKECMDGOALS),all)
+IN_RUN = $(filter $(1),$(if $(filter all,$(GOALS)),$(STEPS),$(GOALS)))
+coloc:        | $(call IN_RUN,genetics)
+expression:   | $(call IN_RUN,coloc)
+mr:           | $(call IN_RUN,coloc)
+druggability: | $(call IN_RUN,coloc)
+spatial:      | $(call IN_RUN,coloc)
+score:        | $(call IN_RUN,coloc expression mr druggability pqtl spatial)
+report:       | $(call IN_RUN,coloc expression mr druggability pqtl spatial score)
+
 data:                       ## download all public inputs (~76 GB) + FinnGen pQTL windows; extract Xenium files
 	bash scripts/download/dl_list.sh data/manifest.txt
 	bash scripts/download/finngen_pqtl.sh

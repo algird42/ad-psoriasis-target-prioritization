@@ -131,7 +131,8 @@ def main():
     gt = gtex(g).rename({"cs_size": "cs_size_q"}, strict=False)
     both = pl.concat([ec.select(cols), gt.select(cols)], how="vertical_relaxed")
     clpp = (both.with_columns((pl.col("pip") * pl.col("cs_specific_prob")).alias("pp"))
-                .sort("pp", descending=True)
+                # ties in pp are broken by variant id so top_shared_variant does not depend on row order
+                .sort(["pp", "v"], descending=[True, False], maintain_order=True)
                 .group_by(["disease", "cs_uid", "gene_id", "qtl_context", "qtl_cs"], maintain_order=True)
                 .agg(pl.col("pp").sum().alias("clpp"), pl.len().alias("n_shared_variants"),
                      pl.col("v").first().alias("top_shared_variant"),
@@ -154,7 +155,9 @@ def main():
         pl.col("qtl_context").map_elements(category, return_dtype=pl.Utf8).alias("qtl_category"))
     clpp = clpp.join(loci, on=["disease", "cs_uid"], how="left").with_columns(
         (pl.col("clpp") >= COLOC).alias("coloc"), (pl.col("clpp") >= STRONG).alias("strong"))
-    clpp = clpp.sort(["disease", "clpp"], descending=[False, True])
+    # full key as tie-break: the row order of the output table is deterministic
+    clpp = clpp.sort(["disease", "clpp", "cs_uid", "gene_id", "qtl_context", "qtl_cs"],
+                     descending=[False, True, False, False, False, False], maintain_order=True)
     clpp.select("disease", "cs_uid", "lead_variant", "lead_rsid", "lead_p", "gwas_gws",
                 "gwas_low_purity", "nearest_gene", "gene", "gene_id", "qtl_category", "qtl_context",
                 "qtl_cs", "qtl_cs_size", "n_shared_variants", "top_shared_variant",
@@ -183,7 +186,8 @@ def main():
                  .with_columns(pl.lit(dis).alias("disease"),
                                pl.col("gene").is_in(list(other)).alias(
                                    "also_in_PSO" if dis == "AD" else "also_in_AD"))
-                 .sort(["max_clpp", "n_coloc"], descending=True))
+                 .sort(["max_clpp", "n_coloc", "gene", "gene_id"], descending=[True, True, False, False],
+                       maintain_order=True))
         tables.append(t)
     tables[0].write_csv(RES / "candidate_genes.tsv", separator="\t")
     tables[1].write_csv(RES / "candidate_genes_pso.tsv", separator="\t")
