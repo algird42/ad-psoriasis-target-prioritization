@@ -1,0 +1,3 @@
+# R 4.6.2. Install: install.packages(c("coloc", "data.table"))
+coloc       5.2.3   # coloc.bf_bf, coloc.abf
+data.table  1.18.6

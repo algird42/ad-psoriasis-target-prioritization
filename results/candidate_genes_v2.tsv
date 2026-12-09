@@ -1,0 +1,69 @@
+disease	gene	gene_id	max_PPH4	best_context	n_tier1	n_tier2	n_tier3	tier1_specificity	ubiquitous_eqtl	n_gtex_coloc_clpp	n_gtex_with_eqtl	n_loci	gwas_leads	in_other_disease	n_coloc_PPH4_0.5	max_PPH4_p12_1e5	contexts_PPH4_0.8	tier3_contexts_clpp	tier3_contexts_lbf	max_PPH4_tier3
+AD	FLG	ENSG00000143631	1.0	GTEx_v10|skin (suprapubic)	2	0	0	1.0	false	2	38	1	chr1_152312600_CACTG_C	false	2	1.0	GTEx_v10|skin; GTEx_v10|skin (suprapubic)			
+AD	OVOL1	ENSG00000172818	1.0	MAGE|LCL	0	2	0	0.0	false	1	7	1	chr11_65791795_A_G	false	2	1.0	GTEx_v10|LCL; MAGE|LCL			
+AD	ARRDC1	ENSG00000197070	1.0	MAGE|LCL	0	3	11	0.0	false	14	29	1	chr9_137605991_G_A	false	3	1.0	GTEx_v10|LCL; GTEx_v10|blood; MAGE|LCL	adipose; adipose (visceral); breast; esophagus (gej); esophagus (muscularis); heart (atrial appendage); heart (left ventricle); lung; muscle; thyroid; tibial nerve		
+AD	AP5B1	ENSG00000254470	1.0	MAGE|LCL	0	2	0	0.0	false	1	16	1	chr11_65791795_A_G	false	2	1.0	GTEx_v10|LCL; MAGE|LCL			
+AD	ENSG00000255404	ENSG00000255404	1.0	MAGE|LCL	0	1	0	0.0	false	0	0	1	chr11_65791795_A_G	false	1	1.0	MAGE|LCL			
+AD	CCR7	ENSG00000126353	0.9999	OneK1K_reannotated|CD8+ TEM cell	2	2	0	0.5	false	0	3	2	chr17_40608272_T_A,chr17_40625921_A_ACTG	false	4	1.0	INTERVAL_RNA|blood; OneK1K_reannotated|CD4+ TCM cell; OneK1K_reannotated|CD8+ TEM cell			
+AD	MIR4435-2HG	ENSG00000172965	0.9997	GTEx_v10|LCL	2	1	2	0.4	false	3	22	1	chr2_111410354_T_C	false	3	0.9999	GTEx_v10|LCL; GTEx_v10|skin; GTEx_v10|skin (suprapubic)	muscle; transverse colon		
+AD	PPP6R1	ENSG00000105063	0.9994	INTERVAL_RNA|blood	0	1	0	0.0	false	0	7	1	chr19_55251894_G_A	false	1	0.9997	INTERVAL_RNA|blood			
+AD	BRSK1	ENSG00000160469	0.9994	INTERVAL_RNA|blood	0	1	0	0.0	false	0	2	1	chr19_55251894_G_A	false	1	0.9997	INTERVAL_RNA|blood			
+AD	IL2RA	ENSG00000134460	0.994	OneK1K_reannotated|CD4+ TCM cell	1	1	0	0.5	false	0	10	1	chr10_6055320_T_C	false	2	0.997	INTERVAL_RNA|blood; OneK1K_reannotated|CD4+ TCM cell			
+AD	ZNF652	ENSG00000198740	0.9848	MAGE|LCL	0	1	0	0.0	false	0	10	1	chr17_49361940_G_A	false	1	0.9923	MAGE|LCL			
+AD	PRORP	ENSG00000100890	0.9767	GTEx_v10|skin	2	1	0	0.667	false	0	18	1	chr14_35150610_A_G	false	3	0.9882	GTEx_v10|LCL; GTEx_v10|skin; GTEx_v10|skin (suprapubic)			
+AD	PPP2R3C	ENSG00000092020	0.9698	MAGE|LCL	2	2	0	0.5	false	0	30	1	chr14_35150610_A_G	false	5	0.9847	GTEx_v10|skin; GTEx_v10|skin (suprapubic); INTERVAL_RNA|blood; MAGE|LCL			
+AD	ENSG00000289093	ENSG00000289093	0.9661	INTERVAL_RNA|blood	0	1	0	0.0	false	0	1	1	chr11_128308903_A_C	false	1	0.9828	INTERVAL_RNA|blood			
+AD	SATB1	ENSG00000182568	0.9643	INTERVAL_RNA|blood	0	1	0	0.0	false	0	17	1	chr3_18410391_C_G	false	1	0.9818	INTERVAL_RNA|blood			
+AD	ENSG00000289398	ENSG00000289398	0.9628	INTERVAL_RNA|blood	0	1	0	0.0	false	0	0	1	chr11_128308903_A_C	false	1	0.981	INTERVAL_RNA|blood			
+AD	SANBR	ENSG00000162929	0.9589	OneK1K_reannotated|naive B cell	1	0	1	0.5	false	0	11	1	chr2_61013401_A_T	false	2	0.9823	OneK1K_reannotated|naive B cell		GTEx_v10|testis	0.9652
+AD	PUS10	ENSG00000162927	0.9584	GTEx_v10|blood	0	1	0	0.0	false	0	31	1	chr2_61013401_A_T	true	1	0.9788	GTEx_v10|blood			
+AD	ETS1	ENSG00000134954	0.9543	INTERVAL_RNA|blood	0	1	0	0.0	false	0	1	1	chr11_128308903_A_C	false	1	0.9766	INTERVAL_RNA|blood			
+AD	PRR5L	ENSG00000135362	0.9308	INTERVAL_RNA|blood	0	1	1	0.0	false	0	14	1	chr11_36397139_C_A	true	1	0.9642	INTERVAL_RNA|blood	adipose (visceral)		
+AD	LRRC32	ENSG00000137507	0.9224	INTERVAL_RNA|blood	0	1	0	0.0	false	0	1	1	chr11_76582682_G_T	false	1	0.9596	INTERVAL_RNA|blood			
+AD	FAM177A1	ENSG00000151327	0.9216	GTEx_v10|skin (suprapubic)	2	0	0	1.0	false	0	31	1	chr14_35150610_A_G	false	2	0.9592	GTEx_v10|skin; GTEx_v10|skin (suprapubic)			
+AD	IL18R1	ENSG00000115604	0.9196	OneK1K_reannotated|NK cell	2	1	0	0.667	false	0	33	1	chr2_102350323_T_C	false	3	0.9581	GTEx_v10|skin; INTERVAL_RNA|blood; OneK1K_reannotated|NK cell			
+AD	IL4	ENSG00000113520	0.9184	GTEx_v10|skin (suprapubic)	2	0	0	1.0	false	0	29	1	chr5_132691989_A_T	false	2	0.9575	GTEx_v10|skin; GTEx_v10|skin (suprapubic)			
+AD	IL1RL1	ENSG00000115602	0.9154	INTERVAL_RNA|blood	0	1	0	0.0	false	0	17	1	chr2_102350323_T_C	false	1	0.9558	INTERVAL_RNA|blood			
+AD	IL18RAP	ENSG00000115607	0.9119	INTERVAL_RNA|blood	0	1	0	0.0	false	0	9	1	chr2_102350323_T_C	false	2	0.9539	INTERVAL_RNA|blood			
+AD	NDUFAF1	ENSG00000137806	0.8973	GTEx_v10|skin (suprapubic)	1	0	0	1.0	false	0	40	1	chr15_41434624_CT_C	false	4	0.9458	GTEx_v10|skin (suprapubic)			
+AD	ENSG00000236525	ENSG00000236525	0.8965	INTERVAL_RNA|blood	0	2	0	0.0	false	0	2	1	chr2_102350323_T_C	false	2	0.9454	GTEx_v10|blood; INTERVAL_RNA|blood			
+AD	ARFRP1	ENSG00000101246	0.8949	GTEx_v10|LCL	0	1	0	0.0	false	0	11	1	chr20_63660477_C_T	false	1	0.9446	GTEx_v10|LCL			
+AD	STMN3	ENSG00000197457	0.8792	OneK1K_reannotated|CD8+ TEM cell	2	0	0	1.0	false	0	14	1	chr20_63660477_C_T	false	2	0.9357	OneK1K_reannotated|CD4+ TEM cell; OneK1K_reannotated|CD8+ TEM cell			
+AD	DDX6	ENSG00000110367	0.8586	INTERVAL_RNA|blood	0	1	0	0.0	false	0	12	1	chr11_118735969_TA_T	false	1	0.9239	INTERVAL_RNA|blood			
+AD	ENSG00000278834	ENSG00000278834	0.857	GTEx_v10|skin	2	1	0	0.667	false	0	14	1	chr17_40625921_A_ACTG	false	4	0.923	GTEx_v10|skin; GTEx_v10|skin (suprapubic); INTERVAL_RNA|blood			
+AD	CHP1	ENSG00000187446	0.8498	GTEx_v10|LCL	0	1	0	0.0	false	0	8	1	chr15_41434624_CT_C	false	1	0.9188	GTEx_v10|LCL			
+AD	SMARCE1	ENSG00000073584	0.8403	INTERVAL_RNA|blood	0	1	0	0.0	false	0	41	1	chr17_40625921_A_ACTG	false	2	0.9132	INTERVAL_RNA|blood			
+AD	GATA3	ENSG00000107485	0.8208	MAGE|LCL	0	1	0	0.0	false	0	2	1	chr10_8051071_G_T	false	1	0.9016	MAGE|LCL			
+AD	NFKBIA	ENSG00000100906	0.8002	INTERVAL_RNA|blood	0	1	0	0.0	false	0	1	1	chr14_35150610_A_G	false	1	0.889	INTERVAL_RNA|blood			
+PSO	ENSG00000236935	ENSG00000236935	0.9971	OneK1K_reannotated|CD4+ TCM cell	10	2	4	0.625	false	6	18	1	chr11_64340263_G_A	false	12	0.9985	GTEx_v10|blood; GTEx_v10|skin (suprapubic); INTERVAL_RNA|blood; OneK1K_reannotated|CD4+ TCM cell; OneK1K_reannotated|CD4+ TEM cell; OneK1K_reannotated|CD8+ TCM cell; OneK1K_reannotated|CD8+ TEM cell; OneK1K_reannotated|MAIT cell; OneK1K_reannotated|NK cell; OneK1K_reannotated|Tem/Temra cytotoxic T cell; OneK1K_reannotated|memory B cell; OneK1K_reannotated|naive B cell	adipose; adipose (visceral); lung; small intestine		
+PSO	CCDC88B	ENSG00000168071	0.9971	INTERVAL_RNA|blood	1	1	0	0.5	false	0	23	1	chr11_64340263_G_A	false	3	0.9986	GTEx_v10|skin; INTERVAL_RNA|blood			
+PSO	ENSG00000255389	ENSG00000255389	0.9962	GTEx_v10|skin	2	3	26	0.065	true	30	48	1	chr6_111592059_C_T	false	6	0.9981	GTEx_v10|LCL; GTEx_v10|blood; GTEx_v10|skin; GTEx_v10|skin (suprapubic); INTERVAL_RNA|blood	adipose (visceral); brain (DLPFC); brain (amygdala); brain (anterior cingulate cortex); brain (caudate); brain (cerebellum); brain (cortex); brain (hippocampus); brain (hypothalamus); brain (nucleus accumbens); brain (putamen); breast; esophagus (gej); heart (atrial appendage); heart (left ventricle); kidney (cortex); liver; ovary; small intestine; stomach; testis; thyroid; tibial nerve; transverse colon; vagina	GTEx_v10|testis	0.9962
+PSO	RGS14	ENSG00000169220	0.9931	GTEx_v10|skin	3	0	43	0.065	true	34	35	1	chr5_177367190_G_A	false	5	0.9965	GTEx_v10|skin; GTEx_v10|skin (suprapubic); OneK1K_reannotated|CD8+ TCM cell	BEST4+ enterocyte; adipose; adipose (visceral); adrenal gland; anorectum goblet cell; artery (aorta); artery (coronary); artery (tibial); brain (DLPFC); brain (anterior cingulate cortex); brain (cerebellum); brain (cortex); brain (hypothalamus); brain (spinal cord); brain (substantia nigra); breast; colonocyte; early colonocyte; esophagus (gej); esophagus (mucosa); esophagus (muscularis); fibroblast; floor plate progenitor; heart (atrial appendage); heart (left ventricle); ileal goblet cell; intestinal crypt stem cell of small intestine; lung; minor salivary gland; muscle; pancreas; prostate; serotonergic neuron; sigmoid colon; small intestine; stomach; testis; thyroid; tibial nerve; transverse colon	GTEx_v10|testis	0.9865
+PSO	ELMO1	ENSG00000155849	0.9826	OneK1K_reannotated|regulatory T cell	4	1	0	0.8	false	0	6	1	chr7_37342861_T_G	false	6	0.9912	INTERVAL_RNA|blood; OneK1K_reannotated|CD4+ TCM cell; OneK1K_reannotated|CD8+ TCM cell; OneK1K_reannotated|CD8+ TEM cell; OneK1K_reannotated|regulatory T cell			
+PSO	SH2B3	ENSG00000111252	0.9766	INTERVAL_RNA|blood	0	1	0	0.0	false	0	2	1	chr12_111427245_C_G	false	1	0.9882	INTERVAL_RNA|blood			
+PSO	PRR5L	ENSG00000135362	0.9616	INTERVAL_RNA|blood	0	1	1	0.0	false	0	14	1	chr11_36409108_G_A	true	1	0.9804	INTERVAL_RNA|blood	adipose (visceral)		
+PSO	ELMO1-AS1	ENSG00000224101	0.9284	OneK1K_reannotated|CD4+ TCM cell	1	0	0	1.0	false	0	0	1	chr7_37342861_T_G	false	1	0.9629	OneK1K_reannotated|CD4+ TCM cell			
+PSO	IL23R	ENSG00000162594	0.9258	INTERVAL_RNA|blood	1	2	0	0.333	false	0	0	1	chr1_67151911_C_G	false	3	0.9615	INTERVAL_RNA|blood; MAGE|LCL; OneK1K_reannotated|CD4+ TCM cell			
+PSO	PPIF	ENSG00000108179	0.9245	INTERVAL_RNA|blood	0	1	0	0.0	false	0	4	1	chr10_79287626_G_C	false	1	0.9608	INTERVAL_RNA|blood			
+PSO	PUS10	ENSG00000162927	0.9159	GTEx_v10|skin	1	0	0	1.0	false	0	31	1	chr2_60864815_G_A	true	1	0.9561	GTEx_v10|skin			
+PSO	BCKDK	ENSG00000103507	0.8998	GTEx_v10|skin	1	0	0	1.0	false	0	3	1	chr16_30904808_G_A	false	1	0.9473	GTEx_v10|skin			
+PSO	RNF40	ENSG00000103549	0.8939	INTERVAL_RNA|blood	0	1	0	0.0	false	0	28	1	chr16_30904808_G_A	false	1	0.944	INTERVAL_RNA|blood			
+PSO	TNFAIP3	ENSG00000118503	0.8913	OneK1K_reannotated|CD4+ TEM cell	2	0	0	1.0	false	0	0	1	chr6_137885905_C_T	false	3	0.9425	OneK1K_reannotated|CD4+ TCM cell; OneK1K_reannotated|CD4+ TEM cell			
+PSO	SPATA2	ENSG00000158480	0.8885	GTEx_v10|skin	2	0	0	1.0	false	0	6	1	chr20_49907751_A_C	false	3	0.941	GTEx_v10|skin; GTEx_v10|skin (suprapubic)			
+PSO	HSD17B1	ENSG00000108786	0.8789	GTEx_v10|skin (suprapubic)	2	0	0	1.0	false	0	5	1	chr17_42628017_TTCTC_T	false	2	0.9355	GTEx_v10|skin; GTEx_v10|skin (suprapubic)			
+PSO	TUBG1	ENSG00000131462	0.8777	GTEx_v10|skin (suprapubic)	2	2	1	0.4	false	0	9	1	chr17_42628017_TTCTC_T	false	5	0.9349	GTEx_v10|skin; GTEx_v10|skin (suprapubic); INTERVAL_RNA|blood; MAGE|LCL		GTEx_v10|testis	0.8461
+PSO	CCR10	ENSG00000184451	0.8673	GTEx_v10|LCL	0	1	0	0.0	false	0	1	1	chr17_42628017_TTCTC_T	false	1	0.9289	GTEx_v10|LCL			
+PSO	TUBG2	ENSG00000037042	0.8638	GTEx_v10|skin	1	0	0	1.0	false	0	36	1	chr17_42628017_TTCTC_T	false	2	0.9269	GTEx_v10|skin			
+PSO	CNTNAP1	ENSG00000108797	0.8535	GTEx_v10|skin (suprapubic)	1	0	0	1.0	false	0	25	1	chr17_42628017_TTCTC_T	false	3	0.9209	GTEx_v10|skin (suprapubic)			
+PSO	PLEKHH3	ENSG00000068137	0.8493	GTEx_v10|skin (suprapubic)	2	1	0	0.667	false	0	13	1	chr17_42628017_TTCTC_T	false	3	0.9185	GTEx_v10|skin; GTEx_v10|skin (suprapubic); MAGE|LCL			
+PSO	CNTNAP1-AS1	ENSG00000267765	0.8487	GTEx_v10|LCL	0	1	0	0.0	false	0	3	1	chr17_42628017_TTCTC_T	false	1	0.9181	GTEx_v10|LCL			
+PSO	RNF114	ENSG00000124226	0.8468	GTEx_v10|skin	1	0	0	1.0	false	0	38	1	chr20_49907751_A_C	false	2	0.917	GTEx_v10|skin			
+PSO	HSD17B1-AS1	ENSG00000266962	0.845	INTERVAL_RNA|blood	0	1	0	0.0	false	0	4	1	chr17_42628017_TTCTC_T	false	1	0.916	INTERVAL_RNA|blood			
+PSO	COASY	ENSG00000068120	0.8337	INTERVAL_RNA|blood	0	1	0	0.0	false	0	11	1	chr17_42628017_TTCTC_T	false	1	0.9093	INTERVAL_RNA|blood			
+PSO	PRSS36	ENSG00000178226	0.8332	GTEx_v10|skin (suprapubic)	1	0	0	1.0	false	0	24	1	chr16_30904808_G_A	false	1	0.909	GTEx_v10|skin (suprapubic)			
+PSO	PPP1R14B	ENSG00000173457	0.8275	INTERVAL_RNA|blood	0	1	0	0.0	false	0	29	1	chr11_64340263_G_A	false	3	0.9056	INTERVAL_RNA|blood			
+PSO	STAT2	ENSG00000170581	0.827	GTEx_v10|LCL	0	2	0	0.0	false	0	7	1	chr12_56259776_A_G	false	4	0.9053	GTEx_v10|LCL; INTERVAL_RNA|blood			
+PSO	CNPY2	ENSG00000257727	0.8226	GTEx_v10|LCL	1	2	0	0.333	false	0	23	1	chr12_56259776_A_G	false	4	0.9027	GTEx_v10|LCL; GTEx_v10|blood; GTEx_v10|skin			
+PSO	COQ10A	ENSG00000135469	0.8167	GTEx_v10|skin (suprapubic)	1	0	0	1.0	false	0	8	1	chr12_56259776_A_G	false	1	0.8991	GTEx_v10|skin (suprapubic)			
+PSO	ZC3H12C	ENSG00000149289	0.81	MAGE|LCL	0	1	1	0.0	false	0	12	1	chr11_110130255_A_G	false	3	0.9373	MAGE|LCL		GTEx_v10|testis	0.882
+PSO	CS	ENSG00000062485	0.8032	INTERVAL_RNA|blood	0	1	0	0.0	false	0	0	1	chr12_56259776_A_G	false	1	0.8909	INTERVAL_RNA|blood			

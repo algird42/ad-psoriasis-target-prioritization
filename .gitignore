@@ -1,0 +1,34 @@
+# Local configuration and secrets
+config.yaml
+.decode_link
+*.token
+.env
+
+# Intermediate files (rebuilt by the pipeline); small sample metadata is kept
+work/*
+!work/GSE206391_patient_disease.tsv
+!work/GSE206391_samples.tsv
+!work/GSE314158_fov.tsv
+!work/finngen_pqtl_probes.tsv
+!work/pqtl_targets.tsv
+
+# Downloaded data never belong in the repository
+ad_pso_data/
+*.h5ad
+*.h5
+*.gz
+*.bgz
+*.tbi
+*.parquet
+*.tar
+*.zip
+*.npz
+results/api_cache/
+
+# Python / R / OS
+__pycache__/
+*.pyc
+.Rhistory
+.RData
+.ipynb_checkpoints/
+.DS_Store

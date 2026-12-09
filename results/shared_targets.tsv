@@ -1,0 +1,4 @@
+gene	score_AD	rank_AD	score_PSO	rank_PSO	genetics_AD	genetics_PSO	druggability	category	mean_score
+PRR5L	0.48924	31	0.49848000000000003	21	0.9308	0.9616	0.3	weak tractability only (PROTAC/other evidence)	0.49386
+IL13	0.5429389966824703	23	0.43017092408590135	28	0.4985	0.49695	1.0	approved/clinical drug	0.4865549603841858
+PUS10	0.53502	24	0.40977	29	0.9584	0.9159	0.3	weak tractability only (PROTAC/other evidence)	0.472395

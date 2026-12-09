@@ -1,0 +1,73 @@
+gene	gene_id	Reynolds2021_in_data	Reynolds2021_expressed_in_skin	Reynolds2021_top_cell_type	Reynolds2021_top_frac	Reynolds2021_up_in_AD_lesional	Reynolds2021_AD_up_cell_types	Reynolds2021_AD_log2FC_top_ct	Reynolds2021_up_in_PSO_lesional	Reynolds2021_PSO_up_cell_types	Reynolds2021_PSO_log2FC_top_ct	BroadAD_in_data	BroadAD_expressed_in_skin	BroadAD_top_cell_type	BroadAD_top_frac	BroadAD_up_in_AD_lesional	BroadAD_AD_up_cell_types	BroadAD_AD_log2FC_top_ct	in_candidates_v2
+CYP24A1	ENSG00000019186	True	False	Keratinocytes	0.009	False		-1.163	False		-1.268	True	False	Keratinocytes	0.005	True	Keratinocytes(0.52)	0.522	False
+SMARCE1	ENSG00000073584	True	True	DC	0.24	True	Endothelial(0.77),Fibroblasts(0.62)	0.852	False		0.61	True	True	VEC	0.265	False		0.623	True
+SPATA2	ENSG00000158480	True	True	Fibroblasts	0.065	False		-0.198	False		-1.145	True	True	VEC	0.054	False		0.134	True
+IL4	ENSG00000113520	True	False	T cells	0.001	False		0.019	False		0.061	True	False	T/NK	0.003	False		0.435	True
+DDX6	ENSG00000110367	True	True	DC	0.393	False		-1.633	False		-1.066	True	True	VEC	0.277	False		0.154	True
+PRKCQ	ENSG00000065675	True	True	T cells	0.121	False		0.067	False		0.048	True	False	T/NK	0.028	False		-0.108	False
+SANBR	ENSG00000162929	True	True	Endothelial	0.036	False		0.467	False		-0.492	True	True	VEC	0.036	False		0.321	True
+BRSK1	ENSG00000160469	True	True	Plasma	0.056							True	False	Plasma	0.045				True
+ENSG00000271590	ENSG00000271590	True	False	Fibroblasts	0.005	False		-0.634	False		-0.848	True	False	Fibroblasts	0.004	False		0.563	False
+ENSG00000255404	ENSG00000255404	True	False	Keratinocytes	0.002	False		-0.384	False		-0.608	True	False	Cornified keratinocytes	0.008				True
+IL2RA	ENSG00000134460	True	True	DC	0.414	True	NK/ILC(1.01)	-1.654	False		-0.89	True	True	T/NK	0.084	True	T/NK(2.19)	2.192	True
+ENSG00000255389	ENSG00000255389	True	False	Fibroblasts	0.016	False		-0.105	False		-0.476	True	False	VEC	0.015	False		0.032	True
+CS	ENSG00000062485	True	True	Keratinocytes	0.3	True	Fibroblasts(0.68),Keratinocytes(0.76),Langerhans(0.63),Macrophages(0.97),NK/ILC(0.92)	0.763	True	DC(1.15),Keratinocytes(0.97),Langerhans(0.71),Macrophages(1.57),NK/ILC(0.65)	0.968	True	True	Keratinocytes	0.145	True	DC(0.77),Fibroblasts(0.97),Keratinocytes(0.77),LEC(0.72),VEC(0.65)	0.773	True
+PLEKHH3	ENSG00000068137	True	True	Keratinocytes	0.067	True	Keratinocytes(1.38)	1.376	True	Keratinocytes(1.37)	1.368	True	True	Pericyte/SMC	0.18	False		-0.027	True
+COQ10A	ENSG00000135469	True	True	Plasma	0.042	True	Fibroblasts(1.28)		False			True	True	VEC	0.054	True	Melanocytes(2.29)	-0.035	True
+CHP1	ENSG00000187446	True	True	Langerhans	0.253	False		-1.021	False		-0.01	True	True	Cornified keratinocytes	0.346	False			True
+NFKBIA	ENSG00000100906	True	True	Macrophages	0.957	True	NK/ILC(2.15)	-0.494	True	NK/ILC(1.77),T cells(1.45)	-0.352	True	True	VEC	0.759	False		-0.966	True
+RNF114	ENSG00000124226	True	True	Fibroblasts	0.609	True	NK/ILC(0.99)	-0.636	True	Endothelial(0.72),Macrophages(0.89),NK/ILC(0.75),T cells(0.66)	0.12	True	True	Macrophages	0.256	False		0.054	True
+ENSG00000289093	ENSG00000289093	False										False							True
+CNPY2	ENSG00000257727	True	True	Endothelial	0.194	False		-0.789	False		-1.454	True	True	Melanocytes	0.341	False		-0.026	True
+PPP6R1	ENSG00000105063	True	True	NK/ILC	0.128	False		-0.446	True	Melanocytes(1.57)	-0.644	True	True	Macrophages	0.183	True	Keratinocytes(0.98),VEC(1.03)	0.524	True
+ETS1	ENSG00000134954	True	True	Endothelial	0.584	False		-0.645	False		-0.889	True	True	VEC	0.451	False		0.49	True
+ENSG00000278834	ENSG00000278834	True	False	DC	0.009	False		0.347	False		-0.54	True	False	Keratinocytes	0.01	False		0.162	True
+TUBG2	ENSG00000037042	True	True	Fibroblasts	0.085	False		-0.155	True	Fibroblasts(1.07),Keratinocytes(2.25),Pericytes(1.63)	1.07	True	True	Schwann	0.068	False		0.784	True
+PRSS36	ENSG00000178226	True	False	Langerhans	0.044	False		0.442	False		-1.547	True	True	Cornified keratinocytes	0.232	False			True
+FLG	ENSG00000143631	True	False	Keratinocytes	0.018	False		-2.813	False		-2.616	True	True	Cornified keratinocytes	0.989	False			True
+FAM177A1	ENSG00000151327	True	True	Keratinocytes	0.531	True	Melanocytes(0.89),NK/ILC(1.16),Pericytes(0.92)	-0.306	True	Melanocytes(0.98)	-0.924	True	True	VEC	0.381	True	Fibroblasts(0.53),Melanocytes(0.51)	0.155	True
+ELMO1-AS1	ENSG00000224101	True	False	Langerhans	0.0	False		-0.094	False		-0.094	True	False	DC	0.0	False		0.0	True
+SH2B3	ENSG00000111252	True	True	Langerhans	0.299	False		-1.13	False		-1.934	True	True	Macrophages	0.426	True	Fibroblasts(0.93),Pericyte/SMC(1.16),VEC(1.52)	1.186	True
+STAT2	ENSG00000170581	True	True	Macrophages	0.171	False		-0.607	False		-0.23	True	True	Melanocytes	0.15	True	Keratinocytes(0.80),LEC(0.82),Melanocytes(1.66),VEC(1.07)	1.656	True
+ENSG00000236525	ENSG00000236525	False										False							True
+TUBG1	ENSG00000131462	True	True	Endothelial	0.251	False		-0.731	True	Melanocytes(1.09)	-0.702	True	True	Cornified keratinocytes	0.134	True	Fibroblasts(0.54),Keratinocytes(1.16),LEC(0.63),VEC(0.94)		True
+ARFRP1	ENSG00000101246	True	True	Endothelial	0.285	False		-0.492	True	Melanocytes(1.23)	-0.897	True	True	Cornified keratinocytes	0.208	True	Keratinocytes(0.85)		True
+COASY	ENSG00000068120	True	True	Endothelial	0.182	False		-0.793	False		-0.288	True	True	Keratinocytes	0.159	True	Keratinocytes(0.78)	0.783	True
+CNTNAP1-AS1	ENSG00000267765	True	False	Melanocytes	0.0	False		0.0	False		0.0	True	False	Schwann	0.001	False		0.0	True
+CNTNAP1	ENSG00000108797	True	False	Plasma	0.042							True	False	Pericyte/SMC	0.019	False		0.64	True
+IL18RAP	ENSG00000115607	True	True	NK/ILC	0.231	False		-1.882	False		-1.011	True	False	T/NK	0.014	True	T/NK(2.45)	2.451	True
+RGS14	ENSG00000169220	True	True	Keratinocytes	0.237	False		-0.343	True	DC(1.53),Endothelial(1.45)	0.146	True	True	Keratinocytes	0.275	True	Keratinocytes(0.75)	0.748	True
+IL18R1	ENSG00000115604	True	True	NK/ILC	0.164	False		-0.57	False		-1.115	True	True	DC	0.107	False		0.19	True
+RNF40	ENSG00000103549	True	True	Keratinocytes	0.109	False		0.225	False		0.434	True	True	Macrophages	0.097	True	DC(0.96),Keratinocytes(0.87),Pericyte/SMC(0.63),VEC(0.66)	0.216	True
+SATB1	ENSG00000182568	True	True	NK/ILC	0.366	True	T cells(1.05)	0.045	False		0.212	True	True	VEC	0.083	True	T/NK(1.19)	0.071	True
+BCKDK	ENSG00000103507	True	True	Macrophages	0.367	True	Keratinocytes(0.91)	-0.24	False		-0.214	True	True	Cornified keratinocytes	0.289	True	DC(0.88),Keratinocytes(1.15),Macrophages(0.94)		True
+ARRDC1	ENSG00000197070	True	True	DC	0.223	True	Keratinocytes(0.71)	-0.405	True	Langerhans(0.98),Melanocytes(1.13)	-0.285	True	True	Cornified keratinocytes	0.187	True	Keratinocytes(0.59)		True
+MIR4435-2HG	ENSG00000172965	True	True	Fibroblasts	0.361	True	Fibroblasts(1.20),Keratinocytes(1.09),Pericytes(2.32)	1.198	True	DC(1.69),Endothelial(2.92),Fibroblasts(1.35),Langerhans(1.14),Macrophages(2.07),Pericytes(2.52),T cells(1.92)	1.355	True	True	LEC	0.203	True	Fibroblasts(2.07),Pericyte/SMC(0.76),T/NK(1.19)	0.784	True
+PPP1R14B	ENSG00000173457	True	True	Keratinocytes	0.471	True	Fibroblasts(1.10)	0.439	False		-0.139	True	True	Keratinocytes	0.645	True	Fibroblasts(1.66),Keratinocytes(0.57),Melanocytes(1.29),T/NK(0.89)	0.569	True
+ZNF652	ENSG00000198740	True	True	NK/ILC	0.072	True	Melanocytes(1.29)	-1.224	True	Langerhans(1.17)	-0.638	True	True	Keratinocytes	0.128	False		-0.429	True
+PDE4A	ENSG00000065989	True	True	Langerhans	0.373	False		-1.072	False		-1.626	True	True	DC	0.315	False		0.84	False
+HSD17B1	ENSG00000108786	True	True	Keratinocytes	0.029	False		-0.254	False		0.711	True	True	Keratinocytes	0.078	True	Keratinocytes(1.38)	1.379	True
+TNFAIP3	ENSG00000118503	True	True	Langerhans	0.703	True	Melanocytes(1.62),NK/ILC(1.82)	-1.051	True	Endothelial(0.84),NK/ILC(1.38),Pericytes(1.57),T cells(0.82)	-1.774	True	True	Macrophages	0.412	False		0.167	True
+STMN3	ENSG00000197457	True	True	Fibroblasts	0.189	False		-0.921	False		-0.944	True	True	Fibroblasts	0.234	False		-0.018	True
+PRORP	ENSG00000100890	True	True	T cells	0.086	True	T cells(1.72)	1.721	True	Endothelial(1.59)	1.026	True	False	Keratinocytes	0.013	False		-0.079	True
+ELMO1	ENSG00000155849	True	True	Endothelial	0.296	False		-0.332	False		0.263	True	True	VEC	0.214	True	T/NK(0.92),VEC(0.62)	0.621	True
+GATA3	ENSG00000107485	True	True	Keratinocytes	0.551	False		-1.653	False		-2.518	True	True	Keratinocytes	0.464	False		-0.3	True
+CCDC88B	ENSG00000168071	True	True	Langerhans	0.107	False		-0.156	False		-0.36	True	True	DC	0.154	False		0.361	True
+PUS10	ENSG00000162927	True	False	Keratinocytes	0.028	False		0.181	False		-0.154	True	False	VEC	0.027	True	VEC(0.64)	0.642	True
+MIR3936HG	ENSG00000233006	False										False							False
+HSD17B1-AS1	ENSG00000266962	True	True	Endothelial	0.074	False		-0.287	False		-0.864	True	False	Keratinocytes	0.023	True	Keratinocytes(0.85)	0.85	True
+IL23R	ENSG00000162594	True	True	NK/ILC	0.022	True	NK/ILC(3.10)	3.099	True	NK/ILC(3.24)	3.242	True	False	T/NK	0.006	False		-0.648	True
+ZC3H12C	ENSG00000149289	True	True	Langerhans	0.24	False		-2.314	False		-4.035	True	True	Macrophages	0.145	False		-0.195	True
+CCR10	ENSG00000184451	True	True	Schwann	0.08	False		-1.273	False		1.042	True	True	Plasma	0.1	False			True
+NDUFAF1	ENSG00000137806	True	True	Langerhans	0.081	False		-0.318	False		0.266	True	True	Keratinocytes	0.063	True	Pericyte/SMC(0.60),VEC(0.70)	0.345	True
+AP5B1	ENSG00000254470	True	True	Macrophages	0.053	False		-0.574	False		-0.728	True	True	Keratinocytes	0.033	True	Keratinocytes(1.02)	1.022	True
+LRRC32	ENSG00000137507	True	True	Fibroblasts	0.41	True	Pericytes(1.82)	-0.331	True	Pericytes(3.03)	0.068	True	True	VEC	0.315	True	Fibroblasts(2.99),Pericyte/SMC(1.22)	0.309	True
+CCR7	ENSG00000126353	True	True	DC	0.769	False		-0.935	True	Macrophages(1.95)	-0.794	True	True	DC	0.133	True	DC(1.41)	1.409	True
+IL1RL1	ENSG00000115602	True	True	Mast	0.58	False		-1.089	False			True	True	Mast	0.251	False		1.592	True
+PPP2R3C	ENSG00000092020	True	True	DC	0.293	False		-0.076	False		-0.314	True	True	VEC	0.159	True	VEC(0.57)	0.575	True
+ENSG00000289398	ENSG00000289398	False										False							True
+PRR5L	ENSG00000135362	True	True	NK/ILC	0.052	False		-2.125	False		-0.818	True	True	LEC	0.062	False		-0.597	True
+IL13	ENSG00000169194	True	True	T cells	0.022	True	T cells(2.13)	2.127	False		1.052	True	True	T/NK	0.062	True	T/NK(4.77)	4.773	False
+OVOL1	ENSG00000172818	True	True	Keratinocytes	0.25	False		-0.683	False		-1.291	True	True	Cornified keratinocytes	0.323	False			True
+ENSG00000236935	ENSG00000236935	True	False	T cells	0.005	False		-0.861	False		-0.777	True	True	T/NK	0.018	False		0.402	True
+PPIF	ENSG00000108179	True	True	Langerhans	0.482	True	DC(0.91),Keratinocytes(1.53)	-0.312	True	DC(1.45),Keratinocytes(1.33),T cells(1.21)	-0.666	True	True	Cornified keratinocytes	0.724	True	Fibroblasts(0.81),Keratinocytes(1.10),T/NK(0.63)		True

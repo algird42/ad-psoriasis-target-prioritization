@@ -1,0 +1,3 @@
+# Copy to config.yaml and set the directory that holds the downloaded data (about 75 GB; see README, Data).
+# The environment variable ADPRIO_DATA overrides this value.
+data_dir: /path/to/ad_pso_data
