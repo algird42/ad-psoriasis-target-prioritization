@@ -506,6 +506,11 @@ make data                              # downloads public inputs listed in data/
 make all                               # steps 01-10 + Excel report
 ```
 
+- **Download check.** `make data` stops with an error if any file still fails its size or MD5 check after
+  one fresh re-download (log: `download.log` in the data directory). `bash tests/test_dl_list.sh` tests
+  this offline.
+- **Parallel runs.** `make -j all` is safe: the Makefile orders the steps (genetics, coloc, then the
+  downstream steps, then score and report).
 - **Hardware used.** A laptop with 15 GB RAM, no swap, and data on a USB flash drive.
 - **Memory cap.** Every heavy step runs under `scripts/run_limited.sh`, a systemd user scope with a hard
   6 GB cap. Without systemd, run `make all RUN=`.
